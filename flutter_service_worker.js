@@ -16,12 +16,12 @@ const RESOURCES = {"canvaskit/chromium/canvaskit.js.symbols": "5a23598a2a8efd18e
 "canvaskit/canvaskit.wasm": "efeeba7dcc952dae57870d4df3111fad",
 "canvaskit/skwasm_st.js.symbols": "c7e7aac7cd8b612defd62b43e3050bdd",
 "version.json": "da1c38bcbfa48e9223cc1db028394d1a",
-"flutter_bootstrap.js": "2b8ccc2a4f20b8909384521c5203f86b",
+"flutter_bootstrap.js": "dfb923a99ca29b910f391f64ca2820b7",
 "assets/NOTICES": "a0723c0827ce261fdf73de6859ef2325",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/FontManifest.json": "5023ebe7604c30d343b2fd6e7da83c72",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
-"assets/fonts/MaterialIcons-Regular.otf": "fea92e2173ddff97a813f4a2e1a08981",
+"assets/fonts/MaterialIcons-Regular.otf": "3f20a956cfe2fea28a99e9e5caf81299",
 "assets/AssetManifest.json": "a10dc06ea987eb9ce7696d039b86c522",
 "assets/assets/fonts/IBMPlexSansArabic-Medium.ttf": "86814679d2f561b68b7910270208f87e",
 "assets/assets/fonts/IBMPlexSansArabic-Bold.ttf": "45a2d8313a9f435bf5fdf0bc3a9edba5",
@@ -32,7 +32,7 @@ const RESOURCES = {"canvaskit/chromium/canvaskit.js.symbols": "5a23598a2a8efd18e
 "index.html": "1f2d79af84daaf04cbd8c89630ea170e",
 "/": "1f2d79af84daaf04cbd8c89630ea170e",
 "manifest.json": "b1f6c9a200170b4df90f388a58454cd3",
-"main.dart.js": "9bec1af5da5c0ce54f786c4baa063490",
+"main.dart.js": "89a573d9cef4e8a3ab2123cd3f707092",
 "flutter.js": "76f08d47ff9f5715220992f993002504"};
 // The application shell files that are downloaded before a service worker can
 // start.
