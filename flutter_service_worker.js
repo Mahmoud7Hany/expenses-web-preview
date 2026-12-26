@@ -16,7 +16,7 @@ const RESOURCES = {"canvaskit/chromium/canvaskit.js.symbols": "5a23598a2a8efd18e
 "canvaskit/canvaskit.wasm": "efeeba7dcc952dae57870d4df3111fad",
 "canvaskit/skwasm_st.js.symbols": "c7e7aac7cd8b612defd62b43e3050bdd",
 "version.json": "da1c38bcbfa48e9223cc1db028394d1a",
-"flutter_bootstrap.js": "fe710a9a7d9e0705d2315a8ed3eaf799",
+"flutter_bootstrap.js": "0022f10b65ab22d6bf920fefb5d049f5",
 "assets/NOTICES": "a0723c0827ce261fdf73de6859ef2325",
 "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": "33b7d9392238c04c131b6ce224e13711",
 "assets/FontManifest.json": "5023ebe7604c30d343b2fd6e7da83c72",
@@ -32,7 +32,7 @@ const RESOURCES = {"canvaskit/chromium/canvaskit.js.symbols": "5a23598a2a8efd18e
 "index.html": "1f2d79af84daaf04cbd8c89630ea170e",
 "/": "1f2d79af84daaf04cbd8c89630ea170e",
 "manifest.json": "b1f6c9a200170b4df90f388a58454cd3",
-"main.dart.js": "9e61ef3f21b999415acd5666e89b4849",
+"main.dart.js": "7c3b5a3a41daf202ac2d3b2159e1bdca",
 "flutter.js": "76f08d47ff9f5715220992f993002504"};
 // The application shell files that are downloaded before a service worker can
 // start.
