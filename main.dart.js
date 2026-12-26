@@ -65340,7 +65340,7 @@ aCV(a){var s=0,r=A.q(t.H),q=1,p=[],o,n,m
 var $async$Ji=A.r(function(b,c){if(b===1){p.push(c)
 s=q}while(true)switch(s){case 0:q=3
 s=6
-return A.e(A.bkU("https://github.com/Mahmoud7Hany/app-downloads/releases/latest/download/expenses.apk",B.qc),$async$Ji)
+return A.e(A.bkU("https://huggingface.co/mahmoud7hany/expenses-app-uploads/resolve/main/expenses-latest.apk",B.qc),$async$Ji)
 case 6:o=c
 if(!o&&a.e!=null)A.c3(a,"\u0645\u0642\u062f\u0631\u0646\u0627\u0634 \u0646\u0641\u062a\u062d \u0627\u0644\u0631\u0627\u0628\u0637",null,!0,null)
 q=1
@@ -65357,7 +65357,7 @@ case 5:return A.o(null,r)
 case 1:return A.n(p.at(-1),r)}})
 return A.p($async$Ji,r)},
 C(a){var s=null,r=A.D(a).ax.a===B.o?B.v:B.w,q=r.a,p=r.d,o=A.qr(s,s,q,s,!0,0,s,s,s,B.F,A.y("\u062d\u0648\u0644 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",s,s,s,s,s,A.B(s,s,p,s,s,s,s,s,s,s,s,17,s,s,B.A,s,s,!0,s,s,s,s,s,s,s,s),s,s,s)),n=r.w,m=r.r,l=m.cs(0.3),k=A.ag(20),j=r.e,i=t.p,h=r.f
-return A.fj(o,q,A.fw(A.a([A.cA(l,A.ab(A.a([A.at(s,A.ap(B.hA,B.r,s,30),B.l,s,s,new A.am(m,s,s,k,s,s,B.t),s,62,s,s,s,s,s,62),B.a2,A.y("\u0627\u0644\u0645\u0635\u0627\u0631\u064a\u0641",s,s,s,s,s,A.B(s,s,p,s,s,s,s,s,s,s,s,18,s,s,B.A,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.ax,A.y("\u062a\u0633\u062c\u064a\u0644 \u0645\u0635\u0627\u0631\u064a\u0641\u0643 \u0648\u062f\u064a\u0648\u0646\u0643 \u0648\u0635\u062f\u0642\u0627\u062a\u0643 \u2014 \u0643\u0644\u0647 \u0639\u0644\u0649 \u062c\u0647\u0627\u0632\u0643.",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,12,s,s,s,s,1.7,!0,s,s,s,s,s,s,s,s),B.aJ,s,s),B.a2,new A.ap3(s)],i),B.k,s,B.f,B.h),n,s,s,B.az),B.aZu,A.bo0(1.75,B.apz,2,8,8,s,B.mY,!0),B.aZd,A.cA(s,A.ab(A.a([new A.dS(B.fp,"\u0645\u062d\u0645\u0648\u062f \u0647\u0627\u0646\u064a","\u0645\u0637\u0648\u0651\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \xb7 Mahmoud7Hany",s,s,r.ax,r.ay,s),A.ej(h,1,s),new A.dS(B.a6C,"\u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u0637\u0648\u0651\u0631","mahmoud29hany.blogspot.com",A.ap(B.xO,j,s,18),new A.asi(this,a),m,n,s)],i),B.k,s,B.f,B.h),s,s,s,B.bm),B.aZy,A.cA(s,A.ab(A.a([new A.dS(B.a7I,"\u0644\u064a\u0646\u0643 \u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u062a\u0637\u0628\u064a\u0642","\u0623\u064a \u062d\u062f \u0639\u0646\u062f\u0647 \u0623\u0646\u062f\u0631\u0648\u064a\u062f \u064a\u0646\u0632\u0651\u0644\u0647 \u0645\u0646 \u0627\u0644\u0644\u064a\u0646\u0643 \u062f\u0647",A.ap(B.xO,j,s,18),new A.asj(this,a),m,n,s)],i),B.k,s,B.f,B.h),s,s,s,B.bm),B.a4,A.y("\u0627\u0644\u0644\u064a\u0646\u0643 \u0628\u064a\u0641\u062a\u062d \u0639\u0644\u0649 \u0627\u0644\u0645\u062a\u0635\u0641\u062d \u0648\u0628\u064a\u0646\u0632\u0651\u0644 \u0622\u062e\u0631 \u0646\u0633\u062e\u0629 \u0639\u0644\u0649 \u0637\u0648\u0644\u060c \u0645\u0646 \u063a\u064a\u0631 \u062a\u0633\u062c\u064a\u0644 \u062f\u062e\u0648\u0644. \u0627\u0628\u0639\u062a\u0647 \u0644\u0623\u064a \u062d\u062f \u0639\u0627\u064a\u0632 \u0627\u0644\u062a\u0637\u0628\u064a\u0642.",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,11.5,s,s,s,s,1.8,!0,s,s,s,s,s,s,s,s),s,s,s),B.aZm,A.cA(s,A.ab(A.a([new A.dS(B.a7U,"\u0633\u064a\u0627\u0633\u0629 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629","\u0628\u064a\u0627\u0646\u0627\u062a\u0643 \u0628\u062a\u062a\u062e\u0632\u0646 \u0641\u064a\u0646 \u0648\u0645\u064a\u0646 \u0628\u064a\u0634\u0648\u0641\u0647\u0627",A.ap(B.dm,j,s,20),new A.ask(a),r.x,r.y,s),A.ej(h,1,s),new A.dS(B.q2,"\u0627\u0644\u0634\u0631\u0648\u0637 \u0648\u0627\u0644\u0623\u062d\u0643\u0627\u0645","\u062d\u0642\u0648\u0642\u0643 \u0648\u0645\u0633\u0624\u0648\u0644\u064a\u0627\u062a\u0643 \u0641\u064a \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",A.ap(B.dm,j,s,20),new A.asl(a),r.as,r.at,s)],i),B.k,s,B.f,B.h),s,s,s,B.bm),B.a3,A.ae(A.a([A.ap(B.lC,j,s,15),B.aB,A.ay(A.y("\u0643\u0644 \u0628\u064a\u0627\u0646\u0627\u062a\u0643 \u0645\u062d\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u062c\u0647\u0627\u0632\u0643\u060c \u0648\u0645\u0641\u064a\u0634 \u0635\u0644\u0627\u062d\u064a\u0629 \u0625\u0646\u062a\u0631\u0646\u062a \u0641\u064a \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u2014 \u0645\u0641\u064a\u0634 \u062d\u0627\u062c\u0629 \u0628\u062a\u0637\u0644\u0639 \u0645\u0646 \u0627\u0644\u0645\u0648\u0628\u0627\u064a\u0644.",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,11.5,s,s,s,s,1.8,!0,s,s,s,s,s,s,s,s),s,s,s),1)],i),B.z,B.f,B.h,s,s),B.a2,A.y("\xa9 2026 \u0627\u0644\u0645\u0635\u0627\u0631\u064a\u0641 \xb7 \u0643\u0644 \u0627\u0644\u062d\u0642\u0648\u0642 \u0645\u062d\u0641\u0648\u0638\u0629",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,11,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),B.aJ,s,s)],i),s,B.l9,B.a8,!1),s,s)}}
+return A.fj(o,q,A.fw(A.a([A.cA(l,A.ab(A.a([A.at(s,A.ap(B.hA,B.r,s,30),B.l,s,s,new A.am(m,s,s,k,s,s,B.t),s,62,s,s,s,s,s,62),B.a2,A.y("\u0627\u0644\u0645\u0635\u0627\u0631\u064a\u0641",s,s,s,s,s,A.B(s,s,p,s,s,s,s,s,s,s,s,18,s,s,B.A,s,s,!0,s,s,s,s,s,s,s,s),s,s,s),B.ax,A.y("\u062a\u0633\u062c\u064a\u0644 \u0645\u0635\u0627\u0631\u064a\u0641\u0643 \u0648\u062f\u064a\u0648\u0646\u0643 \u0648\u0635\u062f\u0642\u0627\u062a\u0643 \u2014 \u0643\u0644\u0647 \u0639\u0644\u0649 \u062c\u0647\u0627\u0632\u0643.",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,12,s,s,s,s,1.7,!0,s,s,s,s,s,s,s,s),B.aJ,s,s),B.a2,new A.ap3(s)],i),B.k,s,B.f,B.h),n,s,s,B.az),B.aZu,A.bo0(1.75,B.apz,2,8,8,s,B.mY,!0),B.aZd,A.cA(s,A.ab(A.a([new A.dS(B.fp,"\u0645\u062d\u0645\u0648\u062f \u0647\u0627\u0646\u064a","\u0645\u0637\u0648\u0651\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \xb7 Mahmoud7Hany",s,s,r.ax,r.ay,s),A.ej(h,1,s),new A.dS(B.a6C,"\u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u0637\u0648\u0651\u0631","mahmoud29hany.blogspot.com",A.ap(B.xO,j,s,18),new A.asi(this,a),m,n,s)],i),B.k,s,B.f,B.h),s,s,s,B.bm),B.aZy,A.cA(s,A.ab(A.a([new A.dS(B.a7I,"\u0644\u064a\u0646\u0643 \u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u062a\u0637\u0628\u064a\u0642","\u0628\u064a\u0646\u0632\u0651\u0644 \u0623\u062d\u062f\u062b \u0646\u0633\u062e\u0629 \u2014 \u0623\u064a \u062d\u062f \u0639\u0646\u062f\u0647 \u0623\u0646\u062f\u0631\u0648\u064a\u062f \u064a\u0646\u0632\u0651\u0644\u0647\u0627 \u0645\u0646 \u0647\u0646\u0627",A.ap(B.xO,j,s,18),new A.asj(this,a),m,n,s)],i),B.k,s,B.f,B.h),s,s,s,B.bm),B.a4,A.y("\u0627\u0644\u0644\u064a\u0646\u0643 \u0628\u064a\u0641\u062a\u062d \u0639\u0644\u0649 \u0627\u0644\u0645\u062a\u0635\u0641\u062d \u0648\u0628\u064a\u0646\u0632\u0651\u0644 \u0622\u062e\u0631 \u0646\u0633\u062e\u0629 \u0639\u0644\u0649 \u0637\u0648\u0644\u060c \u0645\u0646 \u063a\u064a\u0631 \u062a\u0633\u062c\u064a\u0644 \u062f\u062e\u0648\u0644. \u0627\u0628\u0639\u062a\u0647 \u0644\u0623\u064a \u062d\u062f \u0639\u0627\u064a\u0632 \u0627\u0644\u062a\u0637\u0628\u064a\u0642.",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,11.5,s,s,s,s,1.8,!0,s,s,s,s,s,s,s,s),s,s,s),B.aZm,A.cA(s,A.ab(A.a([new A.dS(B.a7U,"\u0633\u064a\u0627\u0633\u0629 \u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629","\u0628\u064a\u0627\u0646\u0627\u062a\u0643 \u0628\u062a\u062a\u062e\u0632\u0646 \u0641\u064a\u0646 \u0648\u0645\u064a\u0646 \u0628\u064a\u0634\u0648\u0641\u0647\u0627",A.ap(B.dm,j,s,20),new A.ask(a),r.x,r.y,s),A.ej(h,1,s),new A.dS(B.q2,"\u0627\u0644\u0634\u0631\u0648\u0637 \u0648\u0627\u0644\u0623\u062d\u0643\u0627\u0645","\u062d\u0642\u0648\u0642\u0643 \u0648\u0645\u0633\u0624\u0648\u0644\u064a\u0627\u062a\u0643 \u0641\u064a \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u062a\u0637\u0628\u064a\u0642",A.ap(B.dm,j,s,20),new A.asl(a),r.as,r.at,s)],i),B.k,s,B.f,B.h),s,s,s,B.bm),B.a3,A.ae(A.a([A.ap(B.lC,j,s,15),B.aB,A.ay(A.y("\u0643\u0644 \u0628\u064a\u0627\u0646\u0627\u062a\u0643 \u0645\u062d\u0641\u0648\u0638\u0629 \u0639\u0644\u0649 \u062c\u0647\u0627\u0632\u0643\u060c \u0648\u0645\u0641\u064a\u0634 \u0635\u0644\u0627\u062d\u064a\u0629 \u0625\u0646\u062a\u0631\u0646\u062a \u0641\u064a \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u2014 \u0645\u0641\u064a\u0634 \u062d\u0627\u062c\u0629 \u0628\u062a\u0637\u0644\u0639 \u0645\u0646 \u0627\u0644\u0645\u0648\u0628\u0627\u064a\u0644.",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,11.5,s,s,s,s,1.8,!0,s,s,s,s,s,s,s,s),s,s,s),1)],i),B.z,B.f,B.h,s,s),B.a2,A.y("\xa9 2026 \u0627\u0644\u0645\u0635\u0627\u0631\u064a\u0641 \xb7 \u0643\u0644 \u0627\u0644\u062d\u0642\u0648\u0642 \u0645\u062d\u0641\u0648\u0638\u0629",s,s,s,s,s,A.B(s,s,j,s,s,s,s,s,s,s,s,11,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),B.aJ,s,s)],i),s,B.l9,B.a8,!1),s,s)}}
 A.asi.prototype={
 $0(){return this.a.Jh(this.b)},
 $S:0}
@@ -72316,19 +72316,28 @@ p.a8()
 case 1:return A.o(q,r)}})
 return A.p($async$OA,r)},
 vV(a){return this.aOA(a)},
-aOA(a){var s=0,r=A.q(t.H),q,p=this,o,n
-var $async$vV=A.r(function(b,c){if(b===1)return A.n(c,r)
-while(true)switch(s){case 0:o=p.b
-n=B.c.lr(o,new A.aAP(a))
-if(n===-1){s=1
-break}s=3
-return A.e(p.D8(o[n]),$async$vV)
-case 3:B.c.iV(o,n)
+aOA(a){var s=0,r=A.q(t.H),q,p=2,o=[],n=[],m=this,l,k,j
+var $async$vV=A.r(function(b,c){if(b===1){o.push(c)
+s=p}while(true)switch(s){case 0:k=m.b
+j=B.c.lr(k,new A.aAP(a))
+if(j===-1){s=1
+break}l=B.c.iV(k,j)
+p=3
+s=6
+return A.e(m.D8(l),$async$vV)
+case 6:n.push(5)
 s=4
-return A.e(p.hB(),$async$vV)
-case 4:p.pk()
-p.a8()
-case 1:return A.o(q,r)}})
+break
+case 3:n=[2]
+case 4:p=2
+s=7
+return A.e(m.hB(),$async$vV)
+case 7:s=n.pop()
+break
+case 5:m.pk()
+m.a8()
+case 1:return A.o(q,r)
+case 2:return A.n(o.at(-1),r)}})
 return A.p($async$vV,r)},
 D8(a){return this.aIV(a)},
 aIV(a){var s=0,r=A.q(t.H),q=this,p,o,n,m
